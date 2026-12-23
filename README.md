@@ -33,13 +33,9 @@ touch, speaker and microphones built in).
 
 ## Printing
 
-Files are in [`3d-print/`](3d-print):
-
-- `clock-buddy-62pct.3mf`: every part, colors assigned, at 62% scale (about 199 mm tall).
-  The parts are spread over more than one plate: use **Arrange** in Bambu Studio.
-- `face-bezel-v2.3mf` / `.stl`: the updated face bezel. It fits the head more easily,
-  has notches for the 90° plug, and holds the screen with two snap clips and grip ribs.
-  Print it face-down, no supports. Use this one instead of the bezel in the full set.
+The print files are on MakerWorld (link coming soon).
+They include every part at 62% scale (about 199 mm tall) and the updated face bezel, which
+holds the screen with two snap clips and has notches for the 90° plug.
 
 Push the screen into the bezel from behind until the two tabs click over its back edge.
 
@@ -80,13 +76,12 @@ firmware/ClockFaceBuddy175/   the Arduino sketch
   buddy_ui.h                  the menu ring
   buddy_web.h                 the phone settings page
   buddy_*.h (sounds)          start-up dongs, alarm chimes, forest loop
-3d-print/                     print files
 images/                       MakerWorld images, moods, photos, app screenshots
 docs/Meet your Clock Buddy.pdf  printable tip sheet
 ```
 
 ## License
 
-The firmware is [MIT](LICENSE). The face bezel, images and tip sheet are
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The clock body and the recorded
-sounds stay under their original creators' licenses. Details: [LICENSE-ASSETS.md](LICENSE-ASSETS.md).
+The firmware is [MIT](LICENSE). The images and tip sheet are
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The recorded sounds stay under
+their original creators' licenses. The print files are licensed on MakerWorld. Details: [LICENSE-ASSETS.md](LICENSE-ASSETS.md).
