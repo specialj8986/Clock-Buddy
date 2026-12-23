@@ -82,4 +82,5 @@ firmware/ClockFaceBuddy175/   the Arduino sketch
   buddy_*.h (sounds)          start-up dongs, alarm chimes, forest loop
 3d-print/                     print files
 images/                       MakerWorld images, moods, photos, app screenshots
+docs/Meet your Clock Buddy.pdf  printable tip sheet
 ```
