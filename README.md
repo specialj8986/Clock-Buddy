@@ -84,3 +84,9 @@ firmware/ClockFaceBuddy175/   the Arduino sketch
 images/                       MakerWorld images, moods, photos, app screenshots
 docs/Meet your Clock Buddy.pdf  printable tip sheet
 ```
+
+## License
+
+The firmware is [MIT](LICENSE). The face bezel, images and tip sheet are
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The clock body and the recorded
+sounds stay under their original creators' licenses. Details: [LICENSE-ASSETS.md](LICENSE-ASSETS.md).
